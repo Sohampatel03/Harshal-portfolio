@@ -282,14 +282,14 @@ export default function HeroSection({ hasPhoto = false }) {
               </div>
               <div className="note-top-copy">
                 <strong>Onclusive</strong>
-                <small>Management Team Lead</small>
+                <small>Content Management Team Lead</small>
               </div>
             </>
           ) : (
             <>
               <span className="note-dot" aria-hidden="true" />
               <strong>Onclusive</strong>
-              <small>Management Team Lead</small>
+              <small>Content Management Team Lead</small>
             </>
           )}
         </div>

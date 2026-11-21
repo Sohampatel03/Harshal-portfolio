@@ -1,7 +1,7 @@
 export const experiences = [
   {
     id: 1,
-    title: "Management Team Lead",
+    title: "Content Management Team Lead",
     company: "Onclusive",
     duration: "Jul 2026 – Present",
     location: "Navi Mumbai, Maharashtra",
