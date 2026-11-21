@@ -55,7 +55,7 @@ export const viewport = { themeColor: "#070f1c", colorScheme: "dark" };
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${headingFont.variable} ${bodyFont.variable} ${monoFont.variable}`}>
-      <body>
+      <body suppressHydrationWarning>
         <a className="skip-link" href="#home">Skip to content</a>
         <PointerEffects />
         <ScrollProgress />
