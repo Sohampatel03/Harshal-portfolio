@@ -18,7 +18,7 @@ Contact form submissions are sent from the server-side route (`POST /api/contact
 3. Copy `.env.example` to `.env.local` and configure these **server-only** environment variables (never prefix secrets with `NEXT_PUBLIC_`):
 
 ```env
-RESEND_API_KEY=re_your_api_key_here
+MAIL_API=re_your_api_key_here
 EMAIL_FROM=onboarding@resend.dev
 CLIENT_EMAIL=harshalgunjal16@gmail.com
 NEXT_PUBLIC_APP_URL=
@@ -26,12 +26,12 @@ NEXT_PUBLIC_APP_URL=
 
 ### Environment variables
 
-- `RESEND_API_KEY`: Server-side Resend API key.
+- `MAIL_API`: Server-side Resend API key.
 - `EMAIL_FROM`: Sender address verified in Resend. The API automatically wraps it as `Harshal Gunjal Portfolio <EMAIL_FROM>`.
 - `CLIENT_EMAIL`: Recipient address (Harshal's Gmail) that receives contact form messages. Visitor emails are attached via `Reply-To`.
 - `NEXT_PUBLIC_APP_URL`: Optional site origin for canonical Open Graph, `robots.txt` and `sitemap.xml` URLs when hosting outside Vercel.
 
-The form returns a `503` unavailable state until `RESEND_API_KEY`, `EMAIL_FROM`, and `CLIENT_EMAIL` are all configured.
+The form returns a `503` unavailable state until `MAIL_API`, `EMAIL_FROM`, and `CLIENT_EMAIL` are all configured.
 
 ### Sender domain & testing limitations
 
@@ -43,7 +43,7 @@ The form returns a `503` unavailable state until `RESEND_API_KEY`, `EMAIL_FROM`,
 
 1. Import the repository in [Vercel](https://vercel.com) (it detects Next.js and `pnpm` automatically).
 2. Open **Project Settings → Environment Variables** and add:
-   - `RESEND_API_KEY`
+   - `MAIL_API`
    - `EMAIL_FROM`
    - `CLIENT_EMAIL`
    - *(Optional)* `NEXT_PUBLIC_APP_URL` if using a custom domain and you want to override `VERCEL_URL`
